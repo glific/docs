@@ -41,13 +41,13 @@ _Representative image to explain the steps in OpenAI API calls in a simple flow_
 
 <img width="475" height="399" alt="Screenshot 2025-12-03 at 11 14 05 AM" src="https://github.com/user-attachments/assets/6cb069f4-45ce-4ed7-8614-fb6b49a2e594" />
 
-- Give the webhook result name - you can use any name. In the screenshot example, it’s named `gpt_response`.
+- Give the webhook result name. Any name works. In the screenshot example, it’s named `gpt_response`.
   
 <img width="564" height="464" alt="Screenshot 2025-12-03 at 11 14 44 AM" src="https://github.com/user-attachments/assets/85241beb-c873-414b-b8ab-edb3eabd68eb" />
 
 3. Add the parameters in the `FUNCTION Body`.
 
-- Click on `Function Body` on the top right corner. You would see the following.
+- Select `Function Body` in the top right corner. It shows the following.
 
 <img width="631" height="440" alt="Screenshot 2025-12-03 at 11 16 57 AM" src="https://github.com/user-attachments/assets/ac874d38-7fed-49a1-8b67-dfd8df439d4c" />
 
@@ -61,7 +61,7 @@ _Representative image to explain the steps in OpenAI API calls in a simple flow_
 
 here `question_text` is the parameter name corresponding to user question. 
 
-`gpt_model` is the parameter to help you select the best model for performing the given task. The model name must correspond to the text models given in the OpenAI API documentation. See [OpenAI models documentation](https://platform.openai.com/docs/models). OpenAI retires older models such as `gpt-4o` and `gpt-4.1`, so pick one that isn't on OpenAI's [deprecations list](https://developers.openai.com/api/docs/deprecations).
+`gpt_model` sets the model that performs the task. The model name must correspond to the text models given in the OpenAI API documentation. See [OpenAI models documentation](https://platform.openai.com/docs/models). OpenAI retires older models such as `gpt-4o` and `gpt-4.1`, so pick one that isn't on OpenAI's [deprecations list](https://developers.openai.com/api/docs/deprecations).
 
 <img width="590" height="408" alt="Screenshot 2025-12-03 at 11 25 27 AM" src="../../static/img/integrations/openai/parse_via_chat_gpt.png" />
 
