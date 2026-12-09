@@ -3,7 +3,7 @@
   <tr>
     <td><b>3 minutes read</b></td>
     <td style={{ paddingLeft: '40px' }}><b>Level: Advanced</b></td>
-    <td style={{ paddingLeft: '40px' }}><b>Last Updated: September 2026</b></td>
+    <td style={{ paddingLeft: '40px' }}><b>Last Updated: December 2026</b></td>
   </tr>
 </table>
 </h4>
@@ -36,7 +36,7 @@ Below that, pick the Model from the dropdown (e.g. gpt-5.6-luna) and set the ass
 
 Examples of settings associated with the model:
 1. Reasoning effort: the effort spent by AI models to think and reason before answering the user query. Higher reasoning effort takes up more in time in generating the response. 
-2. Temperature: Temperature in AI models is a setting that acts as a dial for creativity and randomness. Higher temperature leads to more creative responses, recommended to keep temperature close to 0 for most social impact use cases. 
+2. Temperature: Temperature in AI models is a setting that acts as a dial for creativity and randomness. Higher temperature leads to more creative responses, recommended to keep temperature close to 0 for most social impact use cases. Only some models have this setting. If you don't see it, the model you picked doesn't use it.
 
 
 <img width="1223" height="714" alt="Screenshot 2026-09-03 at 8 36 42 AM" src="https://github.com/user-attachments/assets/e51f86ce-4f52-48d4-ac04-197a11a55433" />
@@ -84,3 +84,30 @@ Edit or create new version of an assistant → Save (creates a new draft version
 
 ### How to use the assistants in the Glific flow?
 The workflow on using the assistants remains the same, can be seen in [Using the OpenAI assistant in the flow editor](https://glific.github.io/docs/docs/Integrations/Filesearch%20Using%20OpenAI%20Assistants/#using-the-openai-assistant-in-floweditor)
+
+
+# Deprecated models and versions
+OpenAI retires older models from time to time. When a model is being retired, Glific marks it **Deprecated** so you can see which assistants need to move to a newer model.
+
+## In the model dropdown
+- The model marked **Best value** is the one we recommend for most assistants.
+- Deprecated models sit in a collapsed **Deprecated** group at the bottom of the dropdown. You can't pick them for a new version.
+
+## Deprecated versions
+A version is deprecated when its model is deprecated, or when the Glific team has replaced it with a newer version. It shows a **Deprecated** label in the version dropdown.
+
+- Deprecated versions are **view only**. You can open one and read its prompt, model and files, but you can't edit it, test it in `Try It Out`, run an evaluation, or make it live.
+- To reuse a deprecated version, open it and select **Copy into a new draft**. This copies its prompt and knowledge base onto the recommended model. Save the draft to keep it as a new version.
+- Deprecated versions that aren't live are grouped under **Deprecated** at the bottom of the version dropdown. The group is collapsed until you open it.
+- A deprecated version that is live, or the one you have open, stays in the main list with its **Deprecated** label, so it's never hidden.
+
+## Versions the Glific team updates for you
+When a model is retired, the Glific team moves live assistants on that model to a newer one. You don't need to do anything, and the assistant ID used in your flows stays the same.
+
+For each assistant that is moved:
+- A new version is created with the same prompt, knowledge base and guardrails, on the newer model, and it is made live. Settings the newer model doesn't support (such as **Temperature**) are dropped.
+- The new version's description says what changed, for example: *Updated by system from Version 1.0 - model changed from gpt-4o to gpt-6-luna because gpt-4o is deprecated*.
+- If the old version didn't have the PII guardrail (which removes personal details such as phone numbers from messages), it is turned on in the new version and the description ends with *and PII guardrail enabled*.
+- The version that was live before is marked deprecated, with the reason *Replaced by Version 2.0* (the number of the new version).
+
+Your other saved versions are not changed. We recommend testing the new live version in `Try It Out` and running an evaluation to compare it with the old one.

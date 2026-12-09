@@ -8,7 +8,7 @@ _**Leverage the capabilities of GPT models developed by OpenAI by using OpenAI A
   <tr>
     <td><b>3 minutes read</b></td>
     <td style={{ paddingLeft: '40px' }}><b>Level: Advanced</b></td>
-    <td style={{ paddingLeft: '40px' }}><b>Last Updated: December 2025</b></td>
+    <td style={{ paddingLeft: '40px' }}><b>Last Updated: December 2026</b></td>
   </tr>
 </table>
 </h4>
@@ -55,13 +55,13 @@ _Representative image to explain the steps in OpenAI API calls in a simple flow_
 
  `{
   "question_text": "@results.question_1",
-   "gpt_model":"gpt-4o",
+   "gpt_model":"gpt-6-luna",
    "prompt":"Answer in less than 5 sentences."
   }`
 
 here `question_text` is the parameter name corresponding to user question. 
 
-`gpt_model` is the parameter to help you select the best model for performing the given task. The model name must correspond to the text models given in the OpenAI API documentation. See [OpenAI models documentation](https://platform.openai.com/docs/models)
+`gpt_model` is the parameter to help you select the best model for performing the given task. The model name must correspond to the text models given in the OpenAI API documentation. See [OpenAI models documentation](https://platform.openai.com/docs/models). OpenAI retires older models such as `gpt-4o` and `gpt-4.1`, so pick one that isn't on OpenAI's [deprecations list](https://developers.openai.com/api/docs/deprecations).
 
 <img width="590" height="408" alt="Screenshot 2025-12-03 at 11 25 27 AM" src="https://github.com/user-attachments/assets/90ba56c3-1565-46bb-b3f0-180172a35bc6" />
 
