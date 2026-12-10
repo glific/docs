@@ -5,7 +5,7 @@
   <tr>
     <td><b>5 minutes read</b></td>
     <td style={{ paddingLeft: '40px' }}><b>Level: Advanced</b></td>
-    <td style={{ paddingLeft: '40px' }}><b>Last Updated: October 2025</b></td>
+    <td style={{ paddingLeft: '40px' }}><b>Last Updated: December 2026</b></td>
   </tr>
 </table>
 </h3>
@@ -143,8 +143,7 @@ Example of exported CSV file:
 
 ### Under the hood
 
-* The translation is being done by GPT3.5 model. Glific is using this via Open AI API keys acquired and for the initial phase bearing the cost of token being exchanged.  
-* The system is designed in a way that in future, other translation engines ex- Google translate etc can be plugged in to replace the GPT3.5 model.  
+* The translation is done by Google Translate.  
 * Requirement [Documents](https://docs.google.com/document/d/1_bxakmNM3QQf--OxU3tRGmAsxy9MV56tsjrH3wLbPPo/edit?tab=t.0#heading=h.719pbrrwuvy9)  
 * Showcase [PPT](https://docs.google.com/presentation/d/1gZDkBm9ybS2rZi2MX4vV6espf_3qMWRgM9YD5_JQ7Og/edit?slide=id.p#slide=id.p)
 
