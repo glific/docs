@@ -8,6 +8,8 @@
 </table>
 </h4>
 
+# AI Assistants
+
 # Overview
 The AI Assistants page (`AI toolkit` → `AI Assistant`) is where staff build, test, evaluate, and publish assistants that get used in Glific flows through their assistant ID (asst_…). Everything for an assistant lives in one place — from editing the prompt to evaluating it against Golden Q&As and taking a version live. 
 
