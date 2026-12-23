@@ -34,7 +34,7 @@ In effect, this feature also enables users to create visual gamified elements su
 
 <img width="602" alt="Screenshot 2025-04-07 at 2 55 53 PM" src="https://github.com/user-attachments/assets/f87da468-9f54-4d84-8bb9-24fd64faead5" />
 
-3. Create a new service account on the Google Cloud which has the “editor” permission to the Google Cloud Studio. Go to Google Cloud Console, and ensure that you’re in the right project. (same project which has the BigQuery and Google Cloud Storage bucket linked to your Glific account)
+3. Create a new service account on the Google Cloud. It does not need any project role. Go to Google Cloud Console, and ensure that you’re in the right project. (same project which has the BigQuery and Google Cloud Storage bucket linked to your Glific account)
 
 - a. Go to API and Services.
 - b. Go to `Credentials` -> `Create Credentials` -> Select `Service Account`
@@ -42,13 +42,13 @@ In effect, this feature also enables users to create visual gamified elements su
 <img width="488" alt="Screenshot 2025-04-07 at 2 57 21 PM" src="https://github.com/user-attachments/assets/5082595d-504f-4c1a-99ec-e33dac660493" />
 
 - c. Give the service account an appropriate name.
-- d. Give the the “editor” access and complete the creation.
+- d. Skip **Grant this service account access to project** (do not add `Owner` or `Editor`) and complete the creation. Glific gets access only to the Slides and folders you share with the service account email, as described in [Create/ Import template design in Google Slides](#1-create-import-template-design-in-google-slides).
 
 <img width="480" alt="Screenshot 2025-04-07 at 2 59 26 PM" src="https://github.com/user-attachments/assets/627d471d-0739-44eb-ab23-bc07ee511a8c" />
 
 - e. Once the service account is created, new keys need to be generated.
 - f. Go to `manage keys` -> `Create new key` -> select `json`.
-- g. This downloads the json file
+- g. This downloads the json file. Never send this file by email or share it in a chat. Delete it from your computer once it is saved in Glific.
 
 <img width="458" alt="Screenshot 2025-04-07 at 3 00 23 PM" src="https://github.com/user-attachments/assets/016099b8-553d-4750-af98-48f81c951f06" />
 
