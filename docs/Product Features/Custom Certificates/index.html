@@ -6,8 +6,8 @@
 <title data-rh="true">Custom Certificates | Glific</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://glific.github.io/docs/docs/Product Features/Custom Certificates"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Custom Certificates | Glific"><meta data-rh="true" name="description" content="7 minutes read"><meta data-rh="true" property="og:description" content="7 minutes read"><link data-rh="true" rel="icon" href="/docs/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://glific.github.io/docs/docs/Product Features/Custom Certificates"><link data-rh="true" rel="alternate" href="https://glific.github.io/docs/docs/Product Features/Custom Certificates" hreflang="en"><link data-rh="true" rel="alternate" href="https://glific.github.io/docs/docs/Product Features/Custom Certificates" hreflang="x-default"><link data-rh="true" rel="preconnect" href="https://35GA1F1DHM-dsn.algolia.net" crossorigin="anonymous"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product Features","item":"https://glific.github.io/docs/docs/category/product-features"},{"@type":"ListItem","position":2,"name":"Custom Certificates","item":"https://glific.github.io/docs/docs/Product Features/Custom Certificates"}]}</script><link rel="search" type="application/opensearchdescription+xml" title="Glific" href="/docs/opensearch.xml">
 <link rel="preconnect" href="https://us.i.posthog.com">
 <script>!function(t,e){var o,s,r,a;e.__SV||(window.posthog=e,e._i=[],e.init=function(n,i,p){function c(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(r=t.createElement("script")).type="text/javascript",r.async=!0,r.src=i.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(a=t.getElementsByTagName("script")[0]).parentNode.insertBefore(r,a);var g=e;for(void 0!==p?g=e[p]=[]:p="posthog",g.people=g.people||[],g.toString=function(t){var e="posthog";return"posthog"!==p&&(e+="."+p),t||(e+=" (stub)"),e},g.people.toString=function(){return g.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys onSessionId".split(" "),s=0;s<o.length;s++)c(g,o[s]);e._i.push([n,i,p])},e.__SV=1)}(document,window.posthog||[]),posthog.init("phc_yoqeZFzoFCxYn2ecSQuR5LxTtWDoLKZ6aTJn2rWL5M8q",{api_host:"https://us.i.posthog.com",id:"default"})</script><link rel="stylesheet" href="/docs/assets/css/styles.983e41a2.css">
-<script src="/docs/assets/js/runtime~main.fd66194a.js" defer="defer"></script>
-<script src="/docs/assets/js/main.216ff59c.js" defer="defer"></script>
+<script src="/docs/assets/js/runtime~main.dfb07815.js" defer="defer"></script>
+<script src="/docs/assets/js/main.8d1fce4a.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
 <svg xmlns="http://www.w3.org/2000/svg" style="display: none;"><defs>
@@ -32,7 +32,7 @@ Use this <a href="https://console.developers.google.com/start/api?id=drive.googl
 </ol>
 <img width="602" alt="Screenshot 2025-04-07 at 2 55 53 PM" src="https://github.com/user-attachments/assets/f87da468-9f54-4d84-8bb9-24fd64faead5">
 <ol start="3">
-<li>Create a new service account on the Google Cloud which has the “editor” permission to the Google Cloud Studio. Go to Google Cloud Console, and ensure that you’re in the right project. (same project which has the BigQuery and Google Cloud Storage bucket linked to your Glific account)</li>
+<li>Create a new service account on the Google Cloud. It does not need any project role. Go to Google Cloud Console, and ensure that you’re in the right project. (same project which has the BigQuery and Google Cloud Storage bucket linked to your Glific account)</li>
 </ol>
 <ul>
 <li>a. Go to API and Services.</li>
@@ -41,13 +41,13 @@ Use this <a href="https://console.developers.google.com/start/api?id=drive.googl
 <img width="488" alt="Screenshot 2025-04-07 at 2 57 21 PM" src="https://github.com/user-attachments/assets/5082595d-504f-4c1a-99ec-e33dac660493">
 <ul>
 <li>c. Give the service account an appropriate name.</li>
-<li>d. Give the the “editor” access and complete the creation.</li>
+<li>d. Skip <strong>Grant this service account access to project</strong> (do not add <code>Owner</code> or <code>Editor</code>) and complete the creation. Glific gets access only to the Slides and folders you share with the service account email, as described in <a href="#1-create-import-template-design-in-google-slides">Create/ Import template design in Google Slides</a>.</li>
 </ul>
 <img width="480" alt="Screenshot 2025-04-07 at 2 59 26 PM" src="https://github.com/user-attachments/assets/627d471d-0739-44eb-ab23-bc07ee511a8c">
 <ul>
 <li>e. Once the service account is created, new keys need to be generated.</li>
 <li>f. Go to <code>manage keys</code> -&gt; <code>Create new key</code> -&gt; select <code>json</code>.</li>
-<li>g. This downloads the json file</li>
+<li>g. This downloads the json file. Never send this file by email or share it in a chat. Delete it from your computer once it is saved in Glific.</li>
 </ul>
 <img width="458" alt="Screenshot 2025-04-07 at 3 00 23 PM" src="https://github.com/user-attachments/assets/016099b8-553d-4750-af98-48f81c951f06">
 <ul>
