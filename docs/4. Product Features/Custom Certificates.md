@@ -44,7 +44,7 @@ In effect, this feature also enables users to create visual gamified elements su
 - c. Give the service account an appropriate name.
 - d. Skip **Grant this service account access to project** (do not add `Owner` or `Editor`) and complete the creation. Glific gets access only to the Slides and folders you share with the service account email, as described in [Create/ Import template design in Google Slides](#1-create-import-template-design-in-google-slides).
 
-<img width="480" alt="Screenshot 2025-04-07 at 2 59 26 PM" src="https://github.com/user-attachments/assets/627d471d-0739-44eb-ab23-bc07ee511a8c" />
+![Name the service account, skip the project roles step and select Done](/img/custom-certificates/custom-certificates_create_service_account.png)
 
 - e. Once the service account is created, new keys need to be generated.
 - f. Go to `manage keys` -> `Create new key` -> select `json`.
@@ -54,7 +54,19 @@ In effect, this feature also enables users to create visual gamified elements su
 
 - h. These JSON needs to be copied into the `Google Slides` provider on the `Settings` page
 
-<img width="457" alt="Screenshot 2025-04-07 at 3 00 39 PM" src="https://github.com/user-attachments/assets/adc38b2e-186b-4b80-b259-0a0a8015d7e2" />
+The file looks like this (values shortened). `client_email` is the service account email. Share the Google Slides templates with this email as **Editor**.
+
+```json
+{
+  "type": "service_account",
+  "project_id": "your-project-id",
+  "private_key_id": "…",
+  "private_key": "-----BEGIN PRIVATE KEY-----\n…\n-----END PRIVATE KEY-----\n",
+  "client_email": "createcertificates@your-project-id.iam.gserviceaccount.com",
+  "client_id": "…",
+  ...
+}
+```
 
 ### Setup on Glific
 
